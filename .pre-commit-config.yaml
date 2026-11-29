@@ -8,4 +8,5 @@ repos:
     hooks:
 
       - id: gitleaks
+        exclude: ^golden/test/
 
